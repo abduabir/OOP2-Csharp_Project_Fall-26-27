@@ -16,6 +16,7 @@ namespace Project02
         public FormLogin()
         {
             InitializeComponent();
+            panel1.BackColor = Color.FromArgb(200, 255, 255, 255);
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
@@ -51,9 +52,23 @@ namespace Project02
                 }
             }
             else
+            {
                 MessageBox.Show("Invalid UserID or Password. Please Try Again.");
+                this.txtUserId.Clear();
+                this.txtPassword.Clear();
+                this.txtUserId.Focus();
+            }
 
             sqlcon.Close();
+        }
+        private void FormLogin_VisibleChanged(object sender, EventArgs e)
+        {
+            if (this.Visible)
+            {
+                this.txtUserId.Clear();
+                this.txtPassword.Clear();
+                this.txtUserId.Focus();
+            }
         }
 
         private void btnClear_Click(object sender, EventArgs e)
