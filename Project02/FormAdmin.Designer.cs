@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
             this.lblUserName = new System.Windows.Forms.Label();
             this.btnLogOut = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
@@ -39,18 +38,9 @@
             this.btnTurfs = new System.Windows.Forms.Button();
             this.btnCustomers = new System.Windows.Forms.Button();
             this.btnStaffs = new System.Windows.Forms.Button();
-            this.oOP2_databaseDataSet = new Project02.OOP2_databaseDataSet();
-            this.oOP2_databaseDataSet1 = new Project02.OOP2_databaseDataSet1();
-            this.turfBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.turfTableAdapter = new Project02.OOP2_databaseDataSet1TableAdapters.TurfTableAdapter();
-            this.panel2 = new System.Windows.Forms.Panel();
             this.pnlShowed = new System.Windows.Forms.Panel();
             this.panel1.SuspendLayout();
             this.pnlbuttons.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.oOP2_databaseDataSet)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.oOP2_databaseDataSet1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.turfBindingSource)).BeginInit();
-            this.pnlShowed.SuspendLayout();
             this.SuspendLayout();
             // 
             // lblUserName
@@ -164,36 +154,8 @@
             this.btnStaffs.UseVisualStyleBackColor = true;
             this.btnStaffs.Click += new System.EventHandler(this.btnStaffs_Click);
             // 
-            // oOP2_databaseDataSet
-            // 
-            this.oOP2_databaseDataSet.DataSetName = "OOP2_databaseDataSet";
-            this.oOP2_databaseDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
-            // 
-            // oOP2_databaseDataSet1
-            // 
-            this.oOP2_databaseDataSet1.DataSetName = "OOP2_databaseDataSet1";
-            this.oOP2_databaseDataSet1.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
-            // 
-            // turfBindingSource
-            // 
-            this.turfBindingSource.DataMember = "Turf";
-            this.turfBindingSource.DataSource = this.oOP2_databaseDataSet1;
-            // 
-            // turfTableAdapter
-            // 
-            this.turfTableAdapter.ClearBeforeFill = true;
-            // 
-            // panel2
-            // 
-            this.panel2.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panel2.Location = new System.Drawing.Point(0, 540);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(801, 10);
-            this.panel2.TabIndex = 1;
-            // 
             // pnlShowed
             // 
-            this.pnlShowed.Controls.Add(this.panel2);
             this.pnlShowed.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlShowed.Location = new System.Drawing.Point(181, 55);
             this.pnlShowed.Name = "pnlShowed";
@@ -212,14 +174,9 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "TurfPRO";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-            this.Load += new System.EventHandler(this.FormAdmin_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.pnlbuttons.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.oOP2_databaseDataSet)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.oOP2_databaseDataSet1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.turfBindingSource)).EndInit();
-            this.pnlShowed.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -237,11 +194,6 @@
         private System.Windows.Forms.Button btnTurfs;
         private System.Windows.Forms.Button btnStaffs;
         private System.Windows.Forms.Button btnBookings;
-        private OOP2_databaseDataSet oOP2_databaseDataSet;
-        private OOP2_databaseDataSet1 oOP2_databaseDataSet1;
-        private System.Windows.Forms.BindingSource turfBindingSource;
-        private OOP2_databaseDataSet1TableAdapters.TurfTableAdapter turfTableAdapter;
-        private System.Windows.Forms.Panel panel2;
         private System.Windows.Forms.Panel pnlShowed;
     }
 }

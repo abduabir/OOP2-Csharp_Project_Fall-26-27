@@ -12,17 +12,12 @@ namespace Project02
 {
     public partial class FormAdmin : Form
     {
-        private DataAccess Da { get; set; }
         public FormLogin Fl { get; set; }
         public FormAdmin()
         {
             InitializeComponent();
-            this.Da = new DataAccess();
-            //this.PopulateGridView();
             LoadPage(new UC_Dashboard());
         }
-        
-
         public FormAdmin(string name, FormLogin fl) : this()
         {
             this.lblUserName.Text += name;
@@ -56,14 +51,6 @@ namespace Project02
         {
 
         }
-
-        private void FormAdmin_Load(object sender, EventArgs e)
-        {
-            // TODO: This line of code loads data into the 'oOP2_databaseDataSet1.Turf' table. You can move, or remove it, as needed.
-            this.turfTableAdapter.Fill(this.oOP2_databaseDataSet1.Turf);
-
-        }
-
         private void lblUserName_Click(object sender, EventArgs e)
         {
 
@@ -94,7 +81,7 @@ namespace Project02
 
         private void btnCustomers_Click(object sender, EventArgs e)
         {
-            LoadPage(new UC_Customers());
+            LoadPage(new UC_Admin_control_Customers());
         }
 
         private void btnBookings_Click(object sender, EventArgs e)
