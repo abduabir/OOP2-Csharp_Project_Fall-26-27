@@ -37,6 +37,8 @@
             this.Column4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pnlInput = new System.Windows.Forms.Panel();
             this.pnlFormContent = new System.Windows.Forms.Panel();
+            this.lblhourlyrate = new System.Windows.Forms.Label();
+            this.btnUpdate = new System.Windows.Forms.Button();
             this.btnShowDetails = new System.Windows.Forms.Button();
             this.txtSearchType = new System.Windows.Forms.TextBox();
             this.txtSearchName = new System.Windows.Forms.TextBox();
@@ -57,8 +59,6 @@
             this.lblTurfName = new System.Windows.Forms.Label();
             this.pnlPlainLebel = new System.Windows.Forms.Panel();
             this.lblTop = new System.Windows.Forms.Label();
-            this.btnUpdate = new System.Windows.Forms.Button();
-            this.lblhourlyrate = new System.Windows.Forms.Label();
             this.pnlTurfsMain.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvTurf)).BeginInit();
             this.pnlInput.SuspendLayout();
@@ -180,6 +180,29 @@
             this.pnlFormContent.Name = "pnlFormContent";
             this.pnlFormContent.Size = new System.Drawing.Size(770, 298);
             this.pnlFormContent.TabIndex = 16;
+            // 
+            // lblhourlyrate
+            // 
+            this.lblhourlyrate.AutoSize = true;
+            this.lblhourlyrate.Font = new System.Drawing.Font("Microsoft Tai Le", 8.139131F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblhourlyrate.ForeColor = System.Drawing.Color.Firebrick;
+            this.lblhourlyrate.Location = new System.Drawing.Point(157, 173);
+            this.lblhourlyrate.Name = "lblhourlyrate";
+            this.lblhourlyrate.Size = new System.Drawing.Size(188, 16);
+            this.lblhourlyrate.TabIndex = 46;
+            this.lblhourlyrate.Text = "[Enter Valid Amount (Numeric)]";
+            this.lblhourlyrate.Visible = false;
+            // 
+            // btnUpdate
+            // 
+            this.btnUpdate.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.btnUpdate.Location = new System.Drawing.Point(390, 120);
+            this.btnUpdate.Name = "btnUpdate";
+            this.btnUpdate.Size = new System.Drawing.Size(150, 37);
+            this.btnUpdate.TabIndex = 45;
+            this.btnUpdate.Text = "Update";
+            this.btnUpdate.UseVisualStyleBackColor = false;
+            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
             // 
             // btnShowDetails
             // 
@@ -374,34 +397,11 @@
             this.lblTop.AutoSize = true;
             this.lblTop.Font = new System.Drawing.Font("Microsoft YaHei", 16.27826F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTop.ForeColor = System.Drawing.Color.DarkGreen;
-            this.lblTop.Location = new System.Drawing.Point(294, 22);
+            this.lblTop.Location = new System.Drawing.Point(299, 12);
             this.lblTop.Name = "lblTop";
             this.lblTop.Size = new System.Drawing.Size(197, 34);
             this.lblTop.TabIndex = 2;
             this.lblTop.Text = "Manage Turfs";
-            // 
-            // btnUpdate
-            // 
-            this.btnUpdate.BackColor = System.Drawing.Color.LightSkyBlue;
-            this.btnUpdate.Location = new System.Drawing.Point(390, 120);
-            this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(150, 37);
-            this.btnUpdate.TabIndex = 45;
-            this.btnUpdate.Text = "Update";
-            this.btnUpdate.UseVisualStyleBackColor = false;
-            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
-            // 
-            // lblhourlyrate
-            // 
-            this.lblhourlyrate.AutoSize = true;
-            this.lblhourlyrate.Font = new System.Drawing.Font("Microsoft Tai Le", 8.139131F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblhourlyrate.ForeColor = System.Drawing.Color.Firebrick;
-            this.lblhourlyrate.Location = new System.Drawing.Point(157, 173);
-            this.lblhourlyrate.Name = "lblhourlyrate";
-            this.lblhourlyrate.Size = new System.Drawing.Size(188, 16);
-            this.lblhourlyrate.TabIndex = 46;
-            this.lblhourlyrate.Text = "[Enter Valid Amount (Numeric)]";
-            this.lblhourlyrate.Visible = false;
             // 
             // UC_Turfs
             // 

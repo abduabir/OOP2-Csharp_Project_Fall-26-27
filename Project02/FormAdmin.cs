@@ -86,7 +86,7 @@ namespace Project02
 
         private void btnBookings_Click(object sender, EventArgs e)
         {
-            LoadPage(new UC_Bookings());
+            LoadPage(new UC_Admin_control_Bookings());
         }
     }
 }

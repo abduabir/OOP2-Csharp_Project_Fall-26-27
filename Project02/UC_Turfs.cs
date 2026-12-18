@@ -21,14 +21,6 @@ namespace Project02
             this.LoadComboFromDb(this.cmbStatus, "Status");
             //this.PopulateGridView();
             this.AutoIdGenerate();
-            pnlInput.Resize += pnlInput_Resize;
-        }
-        private void pnlInput_Resize(object sender, EventArgs e)
-        {
-            pnlFormContent.Left =
-                (pnlInput.ClientSize.Width - pnlFormContent.Width) / 2;
-
-            pnlFormContent.Top = 45;
         }
         private void PopulateGridView(string sql = "select * from Turfs;")
         {
@@ -155,37 +147,24 @@ namespace Project02
                     return;
                 }
 
+                // stop Add from running on a turf that is already saved
                 var query = "select * from Turfs where TurfId = '" + this.txtID.Text + "';";
                 var ds = this.Da.ExecuteQuery(query);
 
                 if (ds.Tables[0].Rows.Count == 1)
                 {
-                    //update
-                    var sql = @"update Turfs
-                                set TurfName = '" + this.txtTurfName.Text + @"',
-                                HourlyRate = " + this.txthourlyrate.Text + @",
-                                Turftype = '" + this.cmbTurftype.Text + @"',
-                                Status = '" + this.cmbStatus.Text + @"'
-                                where TurfId = '" + this.txtID.Text + "';";
-
-                    var count = this.Da.ExecuteDMLQuery(sql);
-
-                    if (count == 1)
-                        MessageBox.Show("Data updated");
-                    else
-                        MessageBox.Show("Data hasn't been updated");
+                    MessageBox.Show("This turf already exists. Use the Update button, or click Clear to add a new turf.");
+                    return;
                 }
+
+                //insert
+                var sql = @"insert into Turfs (TurfID, TurfName, HourlyRate, TurfType, Status) values('" + this.txtID.Text + "', '" + this.txtTurfName.Text + "', " + this.txthourlyrate.Text + ", '" + this.cmbTurftype.Text + "', '" + this.cmbStatus.Text + "');";
+                var count = this.Da.ExecuteDMLQuery(sql);
+
+                if (count == 1)
+                    MessageBox.Show("Data Added");
                 else
-                {
-                    //insert
-                    var sql = @"insert into Turfs (TurfID, TurfName, HourlyRate, TurfType, Status) values('" + this.txtID.Text + "', '" + this.txtTurfName.Text + "', " + this.txthourlyrate.Text + ", '" + this.cmbTurftype.Text + "', '" + this.cmbStatus.Text + "');";
-                    var count = this.Da.ExecuteDMLQuery(sql);
-
-                    if (count == 1)
-                        MessageBox.Show("Data Added");
-                    else
-                        MessageBox.Show("Data hasn't been added");
-                }
+                    MessageBox.Show("Data hasn't been added");
 
                 this.PopulateGridView();
                 this.ClearAll();
